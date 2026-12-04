@@ -24,8 +24,8 @@ const DIFFICULTY_LABEL = { easy: 'Lett', medium: 'Middels', hard: 'Vanskelig' };
 const STYLE_LABEL = { recall: 'Faktakunnskap', concept: 'Forståelse', scenario: 'Praktiske situasjoner', calculation: 'Regneoppgaver' };
 const COUNT_CHOICES = [5, 10, 20, 30, 50];
 const MISSED_ROUND = 20; // most questions in one round of practising earlier mistakes
-// The licence exam: 100 questions, 75 right to pass. No time limit is applied here.
-const EXAM_QUESTIONS = 100;
+// The licence exam: 60 questions, 45 right to pass (at most 15 wrong). No time limit is applied here.
+const EXAM_QUESTIONS = 60;
 const EXAM_PASS_SHARE = 0.75;
 const examPassMark = (total) => Math.ceil(total * EXAM_PASS_SHARE);
 // #q-0045 opens a question (a calculation question with variants gets one of them at
